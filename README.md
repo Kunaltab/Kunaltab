@@ -20,7 +20,7 @@
 
 ## ✦ 01 / THE PERSON BEHIND THE PROJECTS
 
-<img src="./assets/about-bento.svg" width="100%" alt="About Kunal: MCA graduate from Lovely Professional University, exploring analytics, machine learning and engineering. Learning Python, SQL and cloud. Open to entry-level data roles. Approach: understand the problem, explore the data, build useful solutions."/>
+<a href="https://github.com/Kunaltab?tab=repositories"><img src="./assets/about-bento.svg" width="100%" alt="About Kunal — MCA graduate from LPU, focused on analytics, machine learning and data engineering. Explore my repositories."/></a>
 
 <br/>
 
