@@ -20,36 +20,7 @@
 
 ## ✦ 01 / THE PERSON BEHIND THE PROJECTS
 
-<table>
-<tr>
-<td width="63%" valign="top">
-
-### Hey, I'm Kunal 👋
-
-I'm an **MCA graduate from Lovely Professional University**, passionate about discovering patterns in data and turning ideas into useful applications.
-
-My work sits at the intersection of **analytics, machine learning, and software development**. I like building end-to-end projects, strengthening my fundamentals, and making results understandable.
-
-> **My approach:** Understand the problem. Explore the data. Build something that matters.
-
-</td>
-<td width="37%" valign="top">
-
-**⚡ QUICK SNAPSHOT**
-
-🎓 **Education:** MCA, LPU
-
-📍 **Focus:** Data & AI
-
-🛠️ **Building:** Analytics + ML projects
-
-📚 **Learning:** SQL · Python · Cloud
-
-🎯 **Career:** Entry-level data roles
-
-</td>
-</tr>
-</table>
+<img src="./assets/about-bento.svg" width="100%" alt="About Kunal: MCA graduate from Lovely Professional University, exploring analytics, machine learning and engineering. Learning Python, SQL and cloud. Open to entry-level data roles. Approach: understand the problem, explore the data, build useful solutions."/>
 
 <br/>
 
