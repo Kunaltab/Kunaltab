@@ -1,63 +1,127 @@
 <div align="center">
 
-<img width="100%" alt="Kunal Prajapati" src="https://capsule-render.vercel.app/api?type=waving&color=F5C542&height=180&section=header&text=Kunal%20Prajapati&fontSize=42&fontColor=171717&animation=fadeIn"/>
+<img src="./assets/profile-banner.svg" width="100%" alt="Kunal Prajapati — Data portfolio"/>
 
-<img alt="Data Analytics, Data Science, Data Engineering" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=D4A017&center=true&vCenter=true&width=500&lines=Data+Analytics;Data+Science;Data+Engineering"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1400&color=D4A017&center=true&vCenter=true&width=500&lines=Turning+data+into+insight;Building+practical+ML+solutions;Learning+something+new+every+day" alt="Professional focus"/>
 
-**Turning data into meaningful insights and practical solutions.**
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-F5C542?style=for-the-badge&logo=vercel&logoColor=black)](https://kunalxyz.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-F5C542?style=for-the-badge&logo=vercel&logoColor=171717)](https://kunalxyz.vercel.app/)
+[![Repositories](https://img.shields.io/badge/EXPLORE_PROJECTS-242424?style=for-the-badge&logo=github&logoColor=F5C542)](https://github.com/Kunaltab?tab=repositories)
 
 </div>
 
-## 01 / About me
+## 01 — Profile overview
 
-MCA graduate from Lovely Professional University, interested in data analytics, machine learning and data engineering. I enjoy exploring datasets, solving problems with Python and SQL, and building practical data-driven applications.
+<table>
+<tr><td width="60%">
 
-- Currently strengthening Python, SQL, machine learning and cloud fundamentals.
-- Interested in analytical storytelling, predictive modelling and data pipelines.
-- Open to entry-level data roles and collaborative projects.
+**Hi, I'm Kunal.**
 
-## 02 / Technology stack
+MCA graduate from Lovely Professional University. I enjoy working with data, exploring patterns and building applications that solve practical problems.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter)
+Currently developing my skills in Python, SQL, machine learning and cloud fundamentals.
 
-## 03 / Featured projects
+</td><td width="40%">
 
-| Project | Focus |
-| :--- | :--- |
-| [StreamScope Analytics](https://github.com/Kunaltab/StreamScope-Analytics) | Streaming content analytics and recommendations |
-| [ProctorVision AI](https://github.com/Kunaltab/ProctorVision-AI) | AI-assisted exam proctoring |
-| [Air Quality Index](https://github.com/Kunaltab/Air-Quality-Index) | Air quality data analysis |
-| [Diabetes Prediction System](https://github.com/Kunaltab/Diabetics-prediction-system) | Machine learning classification |
+**CURRENT FOCUS**
 
-## 04 / Research & achievements
+- Data Analytics
+- Data Science
+- Data Engineering
 
-- MCA — Lovely Professional University
-- Research work on AI-enhanced examination systems
-- University project award of ₹10,000
+**STATUS:** Open to entry-level opportunities
 
-## 05 / GitHub activity
+</td></tr>
+</table>
+
+## 02 — GitHub analytics dashboard
 
 <div align="center">
 
-<img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Kunaltab&show_icons=true&theme=transparent&title_color=D4A017&icon_color=D4A017&hide_border=true"/>
-<img width="40%" alt="Repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kunaltab&layout=compact&theme=transparent&title_color=D4A017&hide_border=true"/>
-<img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Kunaltab&theme=github-compact&color=D4A017&line=D4A017&point=F5C542&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kunaltab&show_icons=true&bg_color=171717&title_color=F5C542&text_color=FFF5D8&icon_color=F5C542&border_color=554822&border_radius=12" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kunaltab&layout=compact&bg_color=171717&title_color=F5C542&text_color=FFF5D8&border_color=554822&border_radius=12" alt="Repository languages"/>
 
-**Always learning. Always building.**
+<img width="100%" src="https://streak-stats.demolab.com?user=Kunaltab&background=171717&border=554822&stroke=554822&ring=F5C542&fire=F5C542&currStreakNum=FFF5D8&sideNums=FFF5D8&currStreakLabel=F5C542&sideLabels=F5C542&dates=BAB4A3&border_radius=12" alt="Contribution streak"/>
 
-[Explore my repositories](https://github.com/Kunaltab?tab=repositories) · [Visit my portfolio](https://kunalxyz.vercel.app/)
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kunaltab&bg_color=171717&color=F5C542&line=F5C542&point=FFF5D8&area=true&area_color=9A791E&hide_border=false&radius=12" alt="Contribution activity graph"/>
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=F5C542&height=90&section=footer"/>
+</div>
+
+## 03 — Selected projects
+
+<table>
+<tr>
+<td width="50%">
+
+**01 / StreamScope Analytics**
+
+Streaming content intelligence and recommendations.
+
+`Python` · `Streamlit` · `Analytics`
+
+[Explore project ↗](https://github.com/Kunaltab/StreamScope-Analytics)
+
+</td>
+<td width="50%">
+
+**02 / ProctorVision AI**
+
+AI-assisted examination proctoring and computer vision.
+
+`Python` · `OpenCV` · `AI`
+
+[Explore project ↗](https://github.com/Kunaltab/ProctorVision-AI)
+
+</td>
+</tr>
+<tr>
+<td>
+
+**03 / Air Quality Index**
+
+Exploring air quality data and environmental patterns.
+
+`Python` · `Data Analysis`
+
+[Explore project ↗](https://github.com/Kunaltab/Air-Quality-Index)
+
+</td>
+<td>
+
+**04 / Diabetes Prediction System**
+
+Machine learning classification project.
+
+`Python` · `Machine Learning`
+
+[Explore project ↗](https://github.com/Kunaltab/Diabetics-prediction-system)
+
+</td>
+</tr>
+</table>
+
+## 04 — Technical toolkit
+
+| Domain | Technologies |
+| :--- | :--- |
+| Programming & databases | ![Python](https://img.shields.io/badge/Python-F5C542?style=flat-square&logo=python&logoColor=171717) ![SQL](https://img.shields.io/badge/SQL-F5C542?style=flat-square&logo=mysql&logoColor=171717) ![SQLite](https://img.shields.io/badge/SQLite-F5C542?style=flat-square&logo=sqlite&logoColor=171717) |
+| Data science | ![Pandas](https://img.shields.io/badge/Pandas-242424?style=flat-square&logo=pandas&logoColor=F5C542) ![NumPy](https://img.shields.io/badge/NumPy-242424?style=flat-square&logo=numpy&logoColor=F5C542) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-242424?style=flat-square&logo=scikitlearn&logoColor=F5C542) |
+| Visualization | ![Power BI](https://img.shields.io/badge/Power_BI-F5C542?style=flat-square) ![Plotly](https://img.shields.io/badge/Plotly-F5C542?style=flat-square&logo=plotly&logoColor=171717) ![Streamlit](https://img.shields.io/badge/Streamlit-F5C542?style=flat-square&logo=streamlit&logoColor=171717) |
+| Development | ![Git](https://img.shields.io/badge/Git-242424?style=flat-square&logo=git&logoColor=F5C542) ![Jupyter](https://img.shields.io/badge/Jupyter-242424?style=flat-square&logo=jupyter&logoColor=F5C542) |
+
+## 05 — Education & achievements
+
+- **MCA** — Lovely Professional University
+- **Research** — AI-enhanced examination systems
+- **Recognition** — ₹10,000 university project award
+
+---
+
+<div align="center">
+
+**ALWAYS LEARNING / ALWAYS BUILDING**
+
+[Visit my portfolio](https://kunalxyz.vercel.app/) · [Explore my work](https://github.com/Kunaltab?tab=repositories)
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=F5C542&height=8&section=footer"/>
+
 </div>
