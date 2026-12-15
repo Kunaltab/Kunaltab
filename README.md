@@ -42,7 +42,9 @@ Currently developing my skills in Python, SQL, machine learning and cloud fundam
 
 <img width="100%" src="https://streak-stats.demolab.com?user=Kunaltab&background=171717&border=554822&stroke=554822&ring=F5C542&fire=F5C542&currStreakNum=FFF5D8&sideNums=FFF5D8&currStreakLabel=F5C542&sideLabels=F5C542&dates=BAB4A3&border_radius=12" alt="Contribution streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kunaltab&bg_color=171717&color=F5C542&line=F5C542&point=FFF5D8&area=true&area_color=9A791E&hide_border=false&radius=12" alt="Contribution activity graph"/>
+<a href="https://github.com/Kunaltab?tab=overview&from=2026-01-01&to=2026-12-31"><img width="100%" src="https://ghchart.rshah.org/F5C542/Kunaltab" alt="GitHub contribution calendar in yellow"/></a>
+
+<sub>Contribution calendar · [View activity directly on GitHub](https://github.com/Kunaltab?tab=overview)</sub>
 
 </div>
 
