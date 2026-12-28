@@ -1,18 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 134" width="240" height="134">
-<title>Little robot working on a laptop</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 0 260 134" width="260" height="134">
+<title>A little robot waves hello from behind its laptop</title>
 <style>
   .head {animation:bob 3s ease-in-out infinite}
   .eye {transform-origin:100px 54px;animation:blink 4.2s infinite}
-  .spark {animation:light 1.9s ease-in-out infinite alternate}
+  .arm {transform-origin:32px 94px;animation:wave 7s ease-in-out infinite}
+  .hello {transform-origin:161px 50px;animation:greet 7s ease-in-out infinite}
+  @keyframes wave {
+    0%,55%,100% {transform:rotate(-109deg)}
+    8%,22%,36% {transform:rotate(-39deg)}
+    15%,29%,43% {transform:rotate(5deg)}
+  }
+  @keyframes greet {
+    0%,55%,100% {opacity:0;transform:scale(.65)}
+    8% {opacity:1;transform:scale(1.06)}
+    12%,45% {opacity:1;transform:scale(1)}
+  }
   .key {animation:type .6s ease-in-out infinite alternate}
   @keyframes bob {50%{transform:translateY(4px)}}
   @keyframes blink {0%,46%,50%,100%{transform:scaleY(1)} 48%{transform:scaleY(.08)}}
-  @keyframes light {to{opacity:.18}}
   @keyframes type {to{transform:translateY(-5px)}}
   @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <ellipse cx="120" cy="119" rx="100" ry="7" fill="#8493af" opacity=".2"/>
 <g stroke="#19243a" stroke-width="3" stroke-linejoin="round">
+  <path d="M68 87L32 94" stroke-width="14" stroke-linecap="round"/>
+  <path d="M68 87L32 94" stroke="#e9a236" stroke-width="8" stroke-linecap="round"/>
+  <g class="arm">
+    <rect x="26" y="68" width="12" height="26" rx="6" fill="#f4b038"/>
+    <circle cx="32" cy="94" r="7" fill="#ffda79"/>
+    <path fill="#ffdb82" stroke-width="2.4" d="M24 73Q19 70 19 63V51a3 3 0 0 1 6 0v7V45a3 3 0 0 1 6 0v12V44a3 3 0 0 1 6 0v14V48a3 3 0 0 1 6 0v16l3-4c4-4 8 0 5 4l-8 10q-3 3-10 3Z"/>
+    <rect x="23" y="73" width="19" height="7" rx="3" fill="#667e9b" stroke-width="2"/>
+  </g>
   <rect x="61" y="73" width="80" height="42" rx="18" fill="#e9a236"/>
   <g class="head">
     <path d="M99 28V14"/>
@@ -28,5 +46,8 @@
   <path d="M78 112h114v6H78z" fill="#8394b7"/>
   <path d="M155 87l-6 5 6 5m11-10 6 5-6 5" fill="none" stroke="#ffd26f"/>
 </g>
-<path d="M177 21v20m-10-10h20M23 74v12m-6-6h12" class="spark" stroke="#e9ad36" stroke-width="3" stroke-linecap="round"/>
+<g class="hello">
+  <path d="M173 7h43a17 17 0 0 1 17 17v11a17 17 0 0 1-17 17h-36l-20 10 5-12q-10-5-10-15V24a17 17 0 0 1 18-17Z" fill="#ffda79" stroke="#19243a" stroke-width="3" stroke-linejoin="round"/>
+  <text x="194" y="39" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="28" fill="#19243a">Hi!</text>
+</g>
 </svg>
