@@ -1,74 +1,80 @@
-<a href="https://kunalxyz.vercel.app/"><img src="./assets/portfolio-chart.svg" width="100%" alt="Kunal Prajapati · Explore my data analytics and machine learning portfolio"/></a>
+<a href="https://kunalxyz.vercel.app/"><img src="./assets/gold-wave.svg" width="100%" alt="Kunal Prajapati · Data Analytics and Machine Learning · Visit my portfolio"></a>
 
-I’m an MCA graduate from Lovely Professional University. I build tools for exploring data, from movie recommendations to air quality dashboards.
+### About me
 
-**[Open the interactive playground ↗](https://colab.research.google.com/github/Kunaltab/Kunaltab/blob/main/playground.ipynb)** · [Portfolio](https://kunalxyz.vercel.app/) · [Project index](#project-index)
+I’m an MCA graduate from Lovely Professional University. I build dashboards and machine learning apps that let people explore a question for themselves, from finding similar films to comparing air quality across Indian cities.
 
-In Google Colab, choose **Runtime → Run all**. Pick a film, change the matching rules, or edit a SQL query and see the results.
+I’m currently exploring data engineering and building my [SQL query library](https://github.com/Kunaltab/SQL-Queries-Library).
 
-## Try it here
+### Featured projects
 
-### Which film would StreamScope recommend?
+<table>
+<tr>
+<td width="50%" valign="top">
 
-You picked **Alpha**, an action film about a space adventure. Open a choice to check your prediction.
+#### 🎬 [StreamScope Analytics](https://github.com/Kunaltab/StreamScope-Analytics)
 
-<details>
-<summary><strong>ALPHA</strong> · Action · Space adventure</summary>
+Explore the Netflix catalog by genre, year, and IMDb rating. The recommender compares genres and summaries to find up to five distinct matches.
 
-The spelling changed, but the title is the same. StreamScope ignores capitalization and removes the selected title before returning results. Try another choice.
+`Streamlit` `Plotly` `TF-IDF`
 
-</details>
+[How the ranking works →](https://github.com/Kunaltab/StreamScope-Analytics/blob/main/recommender.py)
 
-<details>
-<summary><strong>Beta</strong> · Action · Space journey</summary>
+</td>
+<td width="50%" valign="top">
 
-**Correct.** The words *action* and *space* connect the two films. StreamScope weights genre and summary words with TF-IDF and ranks the matches by cosine similarity. Beta is the only distinct match in this four-row example.
+#### 🌤️ [AirSight Analytics](https://github.com/Kunaltab/AirSight-Analytics)
 
-[See the exact test case](https://github.com/Kunaltab/StreamScope-Analytics/blob/main/tests/test_recommender.py#L7-L16) · [Read the ranking code](https://github.com/Kunaltab/StreamScope-Analytics/blob/main/recommender.py)
+Compare PM2.5 and PM10 readings across Indian cities and seasons. The analysis includes city rankings and station coverage by state.
 
-</details>
+`MySQL` `Pandas` `Jupyter`
 
-<details>
-<summary><strong>Gamma</strong> · Romance · Wedding</summary>
+[Explore the queries →](https://github.com/Kunaltab/AirSight-Analytics/blob/main/Air_quality.sql)
 
-Gamma shares no genre or summary words with Alpha. Its similarity score is zero, so the recommender skips it. Look for a title with a shared theme.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-</details>
+#### 📷 [ProctorVision AI](https://github.com/Kunaltab/ProctorVision-AI)
 
-### Which city has the higher average PM2.5?
+A timed exam portal estimates head pose and tracks objects in webcam frames. It saves an activity log locally for human review.
 
-City A recorded **90 and 10**. City B recorded **65 and 55**. Use these sample readings to predict the result.
+`Flask` `OpenCV` `dlib` `YOLO`
 
-<details>
-<summary>Show a hint</summary>
+[See the vision models →](https://github.com/Kunaltab/ProctorVision-AI#models-used)
 
-Group the readings by city before you rank them. The highest individual reading belongs to A.
+</td>
+<td width="50%" valign="top">
 
-</details>
+#### 🌳 [GlucoLens ML](https://github.com/Kunaltab/GlucoLens-ML)
 
-<details>
-<summary>Reveal the result and SQL</summary>
+An educational diabetes classification app uses eight measurements. A separate evaluation script reports precision, recall, and ROC AUC on held-out data.
 
-**City B wins with 60.** City A averages 50. Here’s how to calculate both averages while excluding PM10 readings.
+`Random Forest` `scikit-learn`
 
-```sql
-SELECT city, AVG(pollutant_avg) AS avg_pm25
-FROM air_quality
-WHERE pollutant_id = 'PM2.5'
-GROUP BY city
-ORDER BY avg_pm25 DESC;
-```
+[Explore the evaluation →](https://github.com/Kunaltab/GlucoLens-ML#evaluation)
 
-[Explore AirSight’s full SQL analysis](https://github.com/Kunaltab/AirSight-Analytics/blob/main/Air_quality.sql)
+</td>
+</tr>
+</table>
 
-</details>
+### Skills & tools
 
-## Project index
-
-| Project | Explore |
+| Area | Toolkit |
 | --- | --- |
-| [StreamScope Analytics](https://github.com/Kunaltab/StreamScope-Analytics) | Filter a Netflix catalog by genre and year, compare IMDb scores, and find related titles. |
-| [AirSight Analytics](https://github.com/Kunaltab/AirSight-Analytics) | Compare seasonal PM2.5 and PM10 patterns across Indian cities with Python and MySQL. |
-| [ProctorVision AI](https://github.com/Kunaltab/ProctorVision-AI) | See how OpenCV, dlib, and YOLO annotate webcam frames for human review during a timed quiz. |
-| [GlucoLens ML](https://github.com/Kunaltab/GlucoLens-ML) | Explore an educational Random Forest classifier and its evaluation on held-out data. |
-| [SQL Queries Library](https://github.com/Kunaltab/SQL-Queries-Library) | Practice joins, aggregations, CTEs, and window functions. |
+| Languages & databases | Python, SQL, MySQL, SQLite |
+| Analysis & visualization | Pandas, NumPy, Power BI, Plotly, Matplotlib, Seaborn |
+| Machine learning & vision | scikit-learn, OpenCV, dlib |
+| Development | Streamlit, Flask, Jupyter, Git |
+
+### GitHub activity
+
+<a href="https://github.com/Kunaltab?tab=repositories"><img src="./assets/contribution-dashboard.svg" width="100%" alt="Contribution activity from October 25 to December 28, 2026. Browse my repositories."></a>
+
+<div align="center">
+  <img src="./assets/coding-bot.svg" width="180" alt="Animated robot coding on a laptop">
+  <h3>Get in touch</h3>
+  <a href="https://kunalxyz.vercel.app/"><b>Portfolio</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Kunaltab?tab=repositories"><b>All repositories</b></a>
+</div>
