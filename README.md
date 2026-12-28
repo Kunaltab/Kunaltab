@@ -1,4 +1,4 @@
-<img src="./assets/profile-banner.svg?v=animated-chart" width="100%" alt="Kunal Prajapati, data analytics and machine learning"/>
+<img src="./assets/portfolio-chart.svg" width="100%" alt="Kunal Prajapati, data analytics and machine learning"/>
 
 I’m an MCA graduate from Lovely Professional University. I build interactive dashboards, investigate patterns with SQL, and turn models into apps people can try.
 
