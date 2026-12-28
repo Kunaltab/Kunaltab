@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 134" width="240" height="134">
+<title>Little robot working on a laptop</title>
+<style>
+  .head {animation:bob 3s ease-in-out infinite}
+  .eye {transform-origin:100px 54px;animation:blink 4.2s infinite}
+  .spark {animation:light 1.9s ease-in-out infinite alternate}
+  .key {animation:type .6s ease-in-out infinite alternate}
+  @keyframes bob {50%{transform:translateY(4px)}}
+  @keyframes blink {0%,46%,50%,100%{transform:scaleY(1)} 48%{transform:scaleY(.08)}}
+  @keyframes light {to{opacity:.18}}
+  @keyframes type {to{transform:translateY(-5px)}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<ellipse cx="120" cy="119" rx="100" ry="7" fill="#8493af" opacity=".2"/>
+<g stroke="#19243a" stroke-width="3" stroke-linejoin="round">
+  <rect x="61" y="73" width="80" height="42" rx="18" fill="#e9a236"/>
+  <g class="head">
+    <path d="M99 28V14"/>
+    <circle cx="99" cy="12" r="6" fill="#ffcb54"/>
+    <rect x="43" y="40" width="111" height="29" rx="9" fill="#e69922"/>
+    <rect x="51" y="23" width="95" height="61" rx="21" fill="#ffcf68"/>
+    <rect x="61" y="34" width="75" height="40" rx="15" fill="#16243b"/>
+    <path class="eye" d="M84 49v9m30-9v9" stroke="#9cecff" stroke-width="7" stroke-linecap="round"/>
+    <path d="M94 61q5 5 10 0" stroke="#fff1cd" stroke-width="2" fill="none"/>
+  </g>
+  <rect x="53" y="97" width="28" height="17" rx="8" fill="#ffd578" class="key"/>
+  <path d="M115 112l10-42h76l-10 42z" fill="#3b4966"/>
+  <path d="M78 112h114v6H78z" fill="#8394b7"/>
+  <path d="M155 87l-6 5 6 5m11-10 6 5-6 5" fill="none" stroke="#ffd26f"/>
+</g>
+<path d="M177 21v20m-10-10h20M23 74v12m-6-6h12" class="spark" stroke="#e9ad36" stroke-width="3" stroke-linecap="round"/>
+</svg>
