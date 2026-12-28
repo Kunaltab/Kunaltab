@@ -1,7 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="310" viewBox="0 0 1120 310" role="img" aria-labelledby="title desc">
 <title id="title">Kunal Prajapati | Data Analytics and Machine Learning</title>
-<desc id="desc">A charcoal and gold portfolio banner with an abstract data chart.</desc>
+<desc id="desc">A gold point traces an illustrative chart against a charcoal grid.</desc>
+<style>
+  @media (prefers-reduced-motion: reduce) {
+    .motion { display: none; }
+  }
+</style>
 <defs>
+  <path id="chart-line" d="M690 220L736 205L777 218L822 165L864 176L908 123L952 137L998 87L1040 104L1080 58"/>
+  <radialGradient id="point-glow">
+    <stop stop-color="#ffdc71" stop-opacity=".68"/>
+    <stop offset="1" stop-color="#ffdc71" stop-opacity="0"/>
+  </radialGradient>
   <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11151c"/><stop offset="1" stop-color="#20252c"/></linearGradient>
   <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f5c542" stop-opacity=".29"/><stop offset="1" stop-color="#f5c542" stop-opacity=".01"/></linearGradient>
   <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#a5b2c4" stroke-opacity=".12"/></pattern>
@@ -16,14 +26,26 @@
   <text x="75" y="43" fill="#f5c542" font-size="13" font-weight="bold" letter-spacing="2.5">DATA PORTFOLIO</text>
   <text x="36" y="121" fill="#f7f5ed" font-size="54" font-weight="bold">Kunal Prajapati</text>
   <text x="40" y="165" fill="#f5c542" font-size="24" font-weight="bold">Data Analytics &amp; Machine Learning</text>
-  <text x="40" y="204" fill="#c4cad3" font-size="18">Exploring data. Building practical applications.</text>
-  <path d="M40 238H603" stroke="#ffffff" stroke-opacity=".18"/>
-  <text x="40" y="273" fill="#aeb7c3" font-size="14" letter-spacing="1.4">PYTHON  /  SQL  /  VISUALIZATION</text>
+
+  <path d="M40 217H603" stroke="#ffffff" stroke-opacity=".18"/>
+  <text x="40" y="252" fill="#aeb7c3" font-size="14" letter-spacing="1.4">PYTHON  /  SQL  /  VISUALIZATION</text>
 </g>
 <g>
   <path d="M688 242H1084M688 184H1084M688 126H1084M688 68H1084" stroke="#a5b2c4" stroke-opacity=".18" stroke-dasharray="3 5"/>
   <path d="M690 220L736 205L777 218L822 165L864 176L908 123L952 137L998 87L1040 104L1080 58V260H690Z" fill="url(#area)"/>
-  <path d="M690 220L736 205L777 218L822 165L864 176L908 123L952 137L998 87L1040 104L1080 58" fill="none" stroke="#f5c542" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <use href="#chart-line" fill="none" stroke="#ad842a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="motion" d="M690 220L736 205L777 218L822 165L864 176L908 123L952 137L998 87L1040 104L1080 58" pathLength="100" fill="none" stroke="#ffdc71" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="100 100" stroke-dashoffset="100" opacity="0">
+    <animate attributeName="stroke-dashoffset" values="100;100;0;0;100" keyTimes="0;.07;.65;.9;1" dur="6s" repeatCount="3"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.07;.75;.9;1" dur="6s" repeatCount="3"/>
+  </path>
+  <g class="motion" opacity="0">
+    <circle r="24" fill="url(#point-glow)"/>
+    <circle r="5" fill="#fff6d0" stroke="#ffcb42" stroke-width="2"/>
+    <animateMotion calcMode="linear" keyTimes="0;.07;.65;1" keyPoints="0;0;1;1" dur="6s" repeatCount="3">
+      <mpath href="#chart-line"/>
+    </animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.07;.69;.84;1" dur="6s" repeatCount="3"/>
+  </g>
   <g fill="#f5c542" stroke="#20252c" stroke-width="2">
     <circle cx="690" cy="220" r="5"/><circle cx="822" cy="165" r="5"/><circle cx="908" cy="123" r="5"/><circle cx="998" cy="87" r="5"/><circle cx="1080" cy="58" r="6"/>
   </g>
