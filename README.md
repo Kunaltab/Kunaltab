@@ -1,4 +1,4 @@
-<a href="https://kunalxyz.vercel.app/"><img src="./assets/gold-wave.svg" width="100%" alt="Kunal Prajapati · Data Analytics and Machine Learning · Visit my portfolio"></a>
+<a href="https://kunalxyz.vercel.app/"><img src="https://raw.githubusercontent.com/Kunaltab/Kunaltab/2f2d64733224a1b3b4d2337a4c994b63a25e90dd/assets/gold-wave.svg" width="100%" alt="Kunal Prajapati · Data Analytics and Machine Learning · Visit my portfolio"></a>
 
 ### About me
 
