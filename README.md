@@ -73,7 +73,7 @@ An educational diabetes classification app uses eight measurements. A separate e
 <a href="https://github.com/Kunaltab?tab=repositories"><img src="./assets/contribution-dashboard.svg" width="100%" alt="Contribution activity from October 25 to December 28, 2026. Browse my repositories."></a>
 
 <div align="center">
-  <img src="./assets/coding-bot.svg" width="180" alt="Animated robot coding on a laptop">
+  <img src="./assets/coding-bot.svg?v=hello" width="240" alt="A little coding robot waves and says Hi!">
   <h3>Get in touch</h3>
   <a href="https://kunalxyz.vercel.app/"><b>Portfolio</b></a> &nbsp; · &nbsp;
   <a href="https://github.com/Kunaltab?tab=repositories"><b>All repositories</b></a>
