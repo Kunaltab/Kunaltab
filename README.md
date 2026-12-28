@@ -1,67 +1,26 @@
-<div align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Kunal Prajapati, data analytics and machine learning portfolio"/>
-</div>
+<img src="./assets/profile-banner.svg" width="100%" alt="Kunal Prajapati, data analytics and machine learning"/>
 
-## About me
+I’m an MCA graduate from Lovely Professional University. I build interactive dashboards, investigate patterns with SQL, and turn models into apps people can try.
 
-I'm an MCA graduate from Lovely Professional University focused on data analytics, machine learning and practical applications. I use Python and SQL to explore datasets, build dashboards and turn findings into tools people can use.
+[Portfolio website](https://kunalxyz.vercel.app/) · [Explore all repositories](https://github.com/Kunaltab?tab=repositories)
 
-[Portfolio website](https://kunalxyz.vercel.app/)
-
-## Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
+## Featured project
 
 ### [StreamScope Analytics](https://github.com/Kunaltab/StreamScope-Analytics)
 
-Explore a streaming catalog through an interactive dashboard and find related titles using TF-IDF and cosine similarity.
+An interactive Netflix catalog dashboard and title recommender. Filter movies and series by genre, type, and release year, compare IMDb score distributions, and export the filtered catalog as CSV.
 
-**Python · Streamlit · Plotly · scikit-learn**
+The recommender combines genres and summaries with TF-IDF, then uses cosine similarity to find up to five distinct matches. Its unit tests cover duplicate titles, missing text, and queries with no relevant matches.
 
-</td>
-<td width="50%" valign="top">
+[Recommendation code](https://github.com/Kunaltab/StreamScope-Analytics/blob/main/recommender.py) · [Unit tests](https://github.com/Kunaltab/StreamScope-Analytics/blob/main/tests/test_recommender.py)
 
-### [AirSight Analytics](https://github.com/Kunaltab/AirSight-Analytics)
+## More projects
 
-Investigate air pollution patterns across Indian cities and seasons with exploratory analysis and SQL queries.
-
-**Python · MySQL · Pandas · Jupyter**
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### [ProctorVision AI](https://github.com/Kunaltab/ProctorVision-AI)
-
-A local exam portal that records webcam observations for human review using computer vision. Detection estimates can be inaccurate.
-
-**Flask · OpenCV · dlib · YOLO**
-
-</td>
-<td valign="top">
-
-### [GlucoLens ML](https://github.com/Kunaltab/GlucoLens-ML)
-
-An educational diabetes classification demo with a Streamlit interface, a Random Forest model and a reproducible baseline evaluation script. It is not a clinical tool.
-
-**Python · scikit-learn · Streamlit**
-
-</td>
-</tr>
-</table>
-
-## Skills
-
-| Area | Tools |
+| Project | What you can explore |
 | --- | --- |
-| Analysis | Python, SQL, Pandas, NumPy |
-| Visualization | Power BI, Plotly, Matplotlib, Seaborn |
-| Machine learning | scikit-learn, OpenCV |
-| Development | Git, GitHub, Jupyter, Flask, Streamlit |
+| [AirSight Analytics](https://github.com/Kunaltab/AirSight-Analytics) | Compare PM2.5 and PM10 across Indian cities and seasons using MySQL queries and a Python notebook. |
+| [ProctorVision AI](https://github.com/Kunaltab/ProctorVision-AI) | A local Flask exam portal with a timed quiz and a webcam review log. It uses OpenCV, dlib, and YOLO to annotate frames. |
+| [GlucoLens ML](https://github.com/Kunaltab/GlucoLens-ML) | An educational diabetes classification demo with a Streamlit interface and a script that evaluates a Random Forest on held-out data. |
+| [SQL Queries Library](https://github.com/Kunaltab/SQL-Queries-Library) | Practice queries covering joins, aggregations, subqueries, CTEs, and window functions. |
 
-## More work
-
-[SQL Queries Library](https://github.com/Kunaltab/SQL-Queries-Library) · [Portfolio source](https://github.com/Kunaltab/Kunal-Builds)
+**Tools I use** · Python, SQL, Pandas, Power BI, Plotly, Streamlit, scikit-learn, and OpenCV.
