@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 238" width="960" height="238">
+<title>Kunal Prajapati — Data analytics and machine learning</title>
+<defs>
+  <linearGradient id="night"><stop stop-color="#0b101b"/><stop offset="1" stop-color="#172037"/></linearGradient>
+  <linearGradient id="gold"><stop stop-color="#ffc34a" stop-opacity="0"/><stop offset=".48" stop-color="#ffda78"/><stop offset="1" stop-color="#ed9132"/></linearGradient>
+  <pattern id="dust" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#91a7ce" opacity=".2"/></pattern>
+  <clipPath id="card"><rect width="960" height="238" rx="19"/></clipPath>
+  <path id="wave" d="M0 100 C120 98 130 -20 233 55 S350 155 498 22"/>
+</defs>
+<style>
+  .trace {stroke-dasharray:45 555;animation:run 7s linear infinite}
+  .raise {animation:rise 5s ease-in-out infinite alternate}
+  .glint {animation:pulse 2.6s ease-in-out infinite}
+  @keyframes run {to {stroke-dashoffset:-600}}
+  @keyframes rise {to {transform:translateY(-15px)}}
+  @keyframes pulse {50% {opacity:.15}}
+  @media (prefers-reduced-motion:reduce) { * {animation:none!important} }
+</style>
+<g clip-path="url(#card)">
+  <rect width="960" height="238" fill="url(#night)"/>
+  <rect x="479" width="481" height="238" fill="url(#dust)"/>
+  <g transform="translate(475 40)" fill="none" stroke="url(#gold)">
+    <g class="raise">
+      <use href="#wave" transform="translate(0 0) scale(1 1.000)" opacity="0.95" stroke-width="1.5"/>
+      <use href="#wave" transform="translate(0 6) scale(1 0.927)" opacity="0.91" stroke-width="1.5"/>
+      <use href="#wave" transform="translate(0 12) scale(1 0.854)" opacity="0.88" stroke-width="1.5"/>
+      <use href="#wave" transform="translate(0 18) scale(1 0.781)" opacity="0.84" stroke-width="1.5"/>
+      <use href="#wave" transform="translate(0 24) scale(1 0.708)" opacity="0.80" stroke-width="1.5"/>
+      <use href="#wave" transform="translate(0 30) scale(1 0.635)" opacity="0.76" stroke-width="1.5"/>
+      <use href="#wave" transform="translate(0 36) scale(1 0.562)" opacity="0.73" stroke-width="1.5"/>
+      <use href="#wave" transform="translate(0 42) scale(1 0.489)" opacity="0.69" stroke-width="1.5"/>
+      <use href="#wave" transform="translate(0 48) scale(1 0.416)" opacity="0.65" stroke-width="1.5"/>
+      <use href="#wave" transform="translate(0 54) scale(1 0.343)" opacity="0.62" stroke-width="1.5"/>
+      <use href="#wave" transform="translate(0 60) scale(1 0.270)" opacity="0.58" stroke-width="1.5"/>
+      <use href="#wave" transform="translate(0 66) scale(1 0.197)" opacity="0.54" stroke-width="1.5"/>
+      <use href="#wave" transform="translate(0 72) scale(1 0.124)" opacity="0.51" stroke-width="1.5"/>
+      <use href="#wave" transform="translate(0 78) scale(1 0.051)" opacity="0.47" stroke-width="1.5"/>
+      <use href="#wave" transform="translate(0 84) scale(1 -0.022)" opacity="0.43" stroke-width="1.5"/>
+      <use href="#wave" transform="translate(0 90) scale(1 -0.095)" opacity="0.40" stroke-width="1.5"/>
+      <use href="#wave" transform="translate(0 96) scale(1 -0.168)" opacity="0.36" stroke-width="1.5"/>
+      <use href="#wave" class="trace" stroke="#fff4cc" stroke-width="3"/>
+      <circle cx="233" cy="55" r="5" fill="#ffde8c" stroke="none"/>
+      <circle cx="233" cy="55" r="12" class="glint" stroke="#ffd478"/>
+    </g>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <circle cx="44" cy="38" r="5" fill="#ffce65"/>
+    <circle cx="44" cy="38" r="10" fill="none" stroke="#ffce65" class="glint"/>
+    <text x="65" y="43" fill="#f5c461" font-size="14" letter-spacing="3" font-weight="bold">KUNALTAB</text>
+    <text x="37" y="114" font-size="54" font-weight="bold" letter-spacing="-2" fill="#fffcf4">Kunal Prajapati</text>
+    <text x="40" y="154" font-size="23" fill="#d5dfef">Data Analytics &amp; Machine Learning</text>
+    <path d="M40 178H431" stroke="#445069"/>
+    <text x="40" y="208" font-size="15" fill="#ffda86" font-weight="bold" letter-spacing="2">PYTHON  /  SQL  /  POWER BI</text>
+  </g>
+</g>
+</svg>
